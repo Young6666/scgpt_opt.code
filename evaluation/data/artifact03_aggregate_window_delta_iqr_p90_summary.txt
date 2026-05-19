@@ -1,0 +1,16 @@
+sample_trace_csv=outputs/mistral_dynamic_profile_full/sample_trace.csv
+num_completed_records_used=238
+max_sample_count=20
+windows=2,3,4
+convergence_delta_threshold=0.050000
+overall_min_generation_sec=4.117468
+overall_max_generation_sec=7.063891
+overall_max_to_min_generation_time_ratio=1.715591
+overall_mean_generation_sec=6.112835
+overall_std_generation_sec=0.838229
+window_2_first_median_delta_le_threshold=3
+window_2_first_p90_delta_le_threshold=8
+window_3_first_median_delta_le_threshold=6
+window_3_first_p90_delta_le_threshold=11
+window_4_first_median_delta_le_threshold=8
+window_4_first_p90_delta_le_threshold=14
